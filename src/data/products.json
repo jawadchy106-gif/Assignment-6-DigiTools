@@ -12,7 +12,7 @@
       "SEO optimization",
       "Export to PDF"
     ],
-    "icon": "/products/writing_23274001.png"
+    "icon": "products/writing_23274001.png"
   },
   {
     "id": 2,
@@ -27,7 +27,7 @@
       "Figma support",
       "Commercial use"
     ],
-    "icon": "/products/design-tool.png"
+    "icon": "products/design-tool.png"
   },
   {
     "id": 3,
@@ -42,7 +42,7 @@
       "Commercial use",
       "No attribution"
     ],
-    "icon": "/products/portfolio.png"
+    "icon": "products/portfolio.png"
   },
   {
     "id": 4,
@@ -57,7 +57,7 @@
       "API access",
       "Custom workflows"
     ],
-    "icon": "/products/operation.png"
+    "icon": "products/operation.png"
   },
   {
     "id": 5,
@@ -72,7 +72,7 @@
       "Scheduler included",
       "Analytics dashboard"
     ],
-    "icon": "/products/social-media.png"
+    "icon": "products/social-media.png"
   },
   {
     "id": 6,
@@ -87,6 +87,6 @@
       "Checkout system",
       "Responsive design"
     ],
-    "icon": "/products/shopping-cart.png"
+    "icon": "products/shopping-cart.png"
   }
 ]

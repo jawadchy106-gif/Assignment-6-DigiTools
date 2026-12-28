@@ -24,7 +24,7 @@ const ProductCard = ({ product, handleAdd, cart }) => {
 
       
       <div className="w-12 h-12 mb-4">
-        <img src={product.icon} alt="" className="w-full h-full object-contain" />
+        <img src={`${import.meta.env.BASE_URL}${product.icon}`} alt="" className="w-full h-full object-contain" />
       </div>
 
      
